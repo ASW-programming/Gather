@@ -21,7 +21,8 @@ coverage/
 .vitest/
 playwright-report/
 playwright/.cache/
-test-results/
+frontend/test-results/
+backend/test-results/
 blob-report/
 
 # ==================================
