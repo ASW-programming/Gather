@@ -2,7 +2,7 @@ import { useId } from "react";
 
 type RadioGroupProps = {
 	legend: string;
-	options: { value: string; label: string; description?: string }[];
+	options: { value: string; label: string }[];
 	value: string | null;
 	onChange: (value: string) => void;
 	required?: boolean;

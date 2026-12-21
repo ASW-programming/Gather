@@ -6,7 +6,7 @@ import { expect, test, vi } from "vitest";
 import RadioGroup from "../RadioGroup";
 
 const options = [
-	{ value: "yes", label: "Yes", description: "See you there" },
+	{ value: "yes", label: "Yes" },
 	{ value: "maybe", label: "Maybe" },
 	{ value: "no", label: "No" },
 ];
@@ -25,7 +25,7 @@ function Controlled() {
 	);
 }
 
-test("renders a named group with labelled options and descriptions", () => {
+test("renders a named group with labelled options", () => {
 	render(<Controlled />);
 
 	expect(
