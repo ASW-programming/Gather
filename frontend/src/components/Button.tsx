@@ -11,7 +11,7 @@ function Button({
 	...props
 }: ButtonProps) {
 	return (
-		<button type={type} className={`button ${className}`.trim()} {...props}>
+		<button type={type} className={className} {...props}>
 			{children}
 		</button>
 	);
