@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { Link, NavLink, useLocation } from "react-router";
 import Button from "./Button";
 import "./styles/AppHeader.css";
@@ -16,7 +16,6 @@ function AppHeader({ links = [] }: AppHeaderProps) {
 	const { key } = useLocation();
 	const [isOpen, setIsOpen] = useState(false);
 	const [previousKey, setPreviousKey] = useState(key);
-	const toggleRef = useRef<HTMLButtonElement>(null);
 
 	// Close the menu on any navigation, including the back button.
 	if (key !== previousKey) {
@@ -32,7 +31,6 @@ function AppHeader({ links = [] }: AppHeaderProps) {
 			{links.length > 0 && (
 				<>
 					<Button
-						ref={toggleRef}
 						className="app-header__toggle"
 						aria-expanded={isOpen}
 						aria-controls="app-header-nav"
